@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "brandSub": "Indie developer",
+    "home": "Home",
+    "works": "Work",
+    "misc": "Essays",
+    "notes": "Notes",
+    "archive": "Archive",
+    "tags": "Tags",
+    "games": "Games",
+    "about": "About",
+    "status": "Online · open to work",
+    "search": "Search",
+    "theme": "Theme",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "music": "Music",
+    "skip": "Skip to content",
+    "novel": "Fiction"
+  },
+  "hero": {
+    "badge": "Year 3 · indie dev",
+    "title": "I turn <em>ideas</em><br>into things that run",
+    "lead": "Projects, rough thoughts and a pile of little toys live here. Interfaces by day, tiny games by night.",
+    "cta1": "See the work",
+    "cta2": "Wander around",
+    "scroll": "Keep scrolling",
+    "types": [
+      "indie developer",
+      "interface tinkerer",
+      "maker of tiny games",
+      "night-shift coder"
+    ]
+  },
+  "home": {
+    "gateEnter": "Enter",
+    "gateHint": "Apps, games, music, stories, notes and gallery — all inside.",
+    "gateRole": "Indie developer · interface & interaction",
+    "gateLoc": "China",
+    "gateSign": "Just doing what I want to do, as hard as I can. If only I could finish it all one day.",
+    "gateFoot": "Still growing",
+    "nowLabel": "Now",
+    "nowOpen": "Building",
+    "nowList": [
+      "Rebuilding the motion on this site",
+      "A local-first ledger app",
+      "Kana flashcards for Japanese"
+    ],
+    "uptimeLabel": "This site has been alive for",
+    "days": "days",
+    "uptimeSub": "counting from the first post",
+    "featured": "Selected work",
+    "latest": "Recent writing",
+    "statWorks": "Projects",
+    "statMisc": "Essays",
+    "statNotes": "Notes",
+    "statDays": "Days",
+    "heat": "Update heatmap",
+    "tags": "Tag cloud",
+    "play": "Play",
+    "playTitle": "2048 / Snake / Memory",
+    "playSub": "Three games, hand-written, zero dependencies",
+    "searchHint": "Search everything",
+    "worksTitle": "Selected work",
+    "miscTitle": "Essays",
+    "notesTitle": "Notes",
+    "viewAll": "View all",
+    "ticker": [
+      "Welcome to my corner",
+      "No ads, no analytics",
+      "Press Ctrl/⌘ + K to search",
+      "Both themes tuned by hand",
+      "The games are waiting",
+      "Writing code is manual labour"
+    ],
+    "quotes": [
+      {
+        "text": "Making complex things look simple is the hard part.",
+        "by": "at some late hour"
+      },
+      {
+        "text": "First make it run, then make it pretty.",
+        "by": "after eight rewrites"
+      },
+      {
+        "text": "Build small things. Finish them.",
+        "by": "a note to self"
+      }
+    ],
+    "statGames": "Games",
+    "statGallery": "Gallery",
+    "galleryTitle": "Gallery",
+    "gallerySub": "Six purposeless pixels. Click to enlarge.",
+    "musicTitle": "Music",
+    "musicSub": "Three loops synthesised live. No network.",
+    "musicCta": "Open player",
+    "gateAside": "BUILDING TONIGHT"
+  },
+  "works": {
+    "tabApps": "Software",
+    "tabGames": "Games",
+    "leadGames": "Small things you can play right in the browser, keys or thumbs.",
+    "playCta": "Play a round",
+    "eyebrow": "Portfolio",
+    "title": "Things I've built",
+    "lead": "Every project is still alive; most are public.",
+    "all": "All",
+    "year": "Year",
+    "role": "Role",
+    "stack": "Stack",
+    "link": "Link",
+    "visit": "Visit project",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "notes": {
+    "eyebrow": "Notes",
+    "title": "Study notes",
+    "lead": "Written for future me, readable by you.",
+    "read": "Read"
+  },
+  "note": {
+    "min": "min read",
+    "toc": "Contents",
+    "top": "Back to top"
+  },
+  "misc": {
+    "eyebrow": "Essays",
+    "title": "Essays",
+    "lead": "Whatever I feel like writing, no structure promised."
+  },
+  "archive": {
+    "eyebrow": "Archive",
+    "title": "Everything",
+    "lead": "Newest first — the whole site on one page."
+  },
+  "tags": {
+    "eyebrow": "Tags",
+    "title": "Tags",
+    "lead": "Everything, grouped by interest."
+  },
+  "games": {
+    "eyebrow": "Playground",
+    "title": "Take a break",
+    "lead": "Three small games. Keyboard or thumb — scores stay in your browser.",
+    "tab2048": "2048",
+    "tabSnake": "Snake",
+    "tabMemory": "Memory",
+    "score": "Score",
+    "best": "Best",
+    "moves": "Moves",
+    "time": "Time",
+    "restart": "Restart",
+    "hint2048": "Arrow keys or WASD to slide tiles; equal numbers merge",
+    "hintSnake": "Arrow keys to steer; eating a spark makes you longer",
+    "hintMemory": "Find every pair; fewer moves is better"
+  },
+  "about": {
+    "kicker": "About",
+    "kickerPage": "About",
+    "title": "Hi, I'm JujuMLQwQ",
+    "lead": "Indie developer who likes interfaces with a pulse.",
+    "cta": "Say hi",
+    "skillsTitle": "Skills",
+    "findTitle": "Find me",
+    "statusTitle": "Status"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Pixels at night",
+    "lead": "No client, no brief — just the light in my head, kept on a canvas.",
+    "hint": "Click to enlarge. Arrow keys move between pieces, Esc to close."
+  },
+  "music": {
+    "eyebrow": "Music",
+    "title": "Sound while typing",
+    "lead": "Three loops synthesised live in WebAudio. No audio files, no network.",
+    "prev": "Prev",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause",
+    "volume": "Vol",
+    "note": "Everything is synthesised locally. Browsers only allow sound after a click — that is the rule, not a bug.",
+    "playing": "playing",
+    "paused": "paused"
+  },
+  "seo": {
+    "galleryDesc": "Purposeless night-time pixel work.",
+    "musicDesc": "Three loops synthesised in WebAudio.",
+    "homeDesc": "JujuMLQwQ's personal site: projects, essays, notes, a gallery, music, and three small games you can play.",
+    "worksDesc": "Portfolio: desktop tools, static sites and front-end experiments.",
+    "miscDesc": "Essays on technology, aesthetics and useless ideas.",
+    "notesDesc": "Notes left behind while learning things.",
+    "archiveDesc": "Everything, archived by date.",
+    "tagsDesc": "Browse everything by tag.",
+    "gamesDesc": "Three dependency-free games: 2048, Snake and Memory.",
+    "aboutDesc": "About JujuMLQwQ: indie developer building interfaces and small tools."
+  },
+  "search": {
+    "placeholder": "Search work, essays, notes…",
+    "empty": "Nothing found. Try another word?",
+    "hint": "Enter to open · Esc to close"
+  },
+  "footer": {
+    "note": "Hand-written HTML/CSS/JS. No framework, no trackers.",
+    "navTitle": "Navigate",
+    "findTitle": "Find me",
+    "built": "Built",
+    "madeWith": "with a zero-dependency static generator"
+  },
+  "notfound": {
+    "title": "This page wandered off",
+    "text": "The link may be stale, or I moved the file.",
+    "cta": "Back home"
+  },
+  "mascot": {
+    "name": "Kujira",
+    "hint": "I'm Kujira. Click me to chat, drag me anywhere, double-click for a new pose.",
+    "close": "Hide mascot",
+    "lines": [
+      "Still rebuilding this site. Lost count of the version.",
+      "Press Ctrl / ⌘ + K to search everything.",
+      "Blink once in a while, your eyes will thank you.",
+      "Four projects on the work page. Pick one.",
+      "The notes are things nobody reads. I like them anyway.",
+      "There are three little games in here, by the way.",
+      "You can drag me somewhere else. I don't mind."
+    ]
+  },
+  "software": {
+    "eyebrow": "Portfolio",
+    "title": "Software I've built",
+    "lead": "Every project still runs. Most of the source is public.",
+    "crumb": "Work"
+  },
+  "ui": {
+    "cat": "Category",
+    "year": "Year",
+    "info": "Info",
+    "role": "Role",
+    "stack": "Stack",
+    "prev": "Previous",
+    "next": "Next",
+    "projects": "projects · all built solo",
+    "posts": "posts",
+    "years": "year",
+    "note": "Note",
+    "misc": "Essay",
+    "skills": "Skills",
+    "now": "Now",
+    "enter": "Enter",
+    "tags": [
+      "design",
+      "frontend",
+      "games",
+      "Rust",
+      "pixel",
+      "tinkering"
+    ]
+  },
+  "novel": {
+    "eyebrow": "fiction · short stories",
+    "title": "The Story Shelf",
+    "lead": "Short stories written late at night. They solve nothing — they just keep you company for a while.",
+    "shelf": "The Shelf",
+    "read": "Read story",
+    "back": "Back to shelf",
+    "words": "words",
+    "crumb": "Fiction",
+    "chapter": "Chapter",
+    "readMin": "about",
+    "min": "min read",
+    "foot": "Stories end, but the ones you love stay."
+  }
+}

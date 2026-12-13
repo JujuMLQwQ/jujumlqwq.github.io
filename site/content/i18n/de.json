@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "brandSub": "Indie-Entwickler",
+    "home": "Start",
+    "works": "Projekte",
+    "misc": "Notizen",
+    "notes": "Lernnotizen",
+    "archive": "Archiv",
+    "tags": "Tags",
+    "games": "Spiele",
+    "about": "Über",
+    "status": "Online · offen für Aufträge",
+    "search": "Suche",
+    "theme": "Theme",
+    "menu": "Menü",
+    "gallery": "Galerie",
+    "music": "Musik",
+    "skip": "Zum Inhalt",
+    "novel": "Geschichten"
+  },
+  "hero": {
+    "badge": "Jahr 3 · Indie-Entwicklung",
+    "title": "Ich mache aus <em>Ideen</em><br>Dinge, die laufen",
+    "lead": "Hier liegen meine Projekte, lose Gedanken und ein Haufen kleiner Spielzeuge. Tags Oberflächen, nachts Minispiele.",
+    "cta1": "Arbeiten ansehen",
+    "cta2": "Einfach stöbern",
+    "scroll": "Weiter scrollen",
+    "types": [
+      "Indie-Entwickler",
+      "Interface-Bastler",
+      "Minispiel-Macher",
+      "Nachtcoder"
+    ]
+  },
+  "home": {
+    "gateEnter": "Eintreten",
+    "gateHint": "Apps, Spiele, Musik, Geschichten, Notizen und Galerie — alles drin.",
+    "gateRole": "Indie-Entwickler · Interface & Interaktion",
+    "gateLoc": "China",
+    "gateSign": "Ich tue einfach so gut ich kann, was ich will. Wenn ich das eines Tages alles schaffen könnte.",
+    "gateFoot": "Wächst noch",
+    "nowLabel": "Jetzt",
+    "nowOpen": "Baue gerade",
+    "nowList": [
+      "Die Bewegung dieser Seite neu bauen",
+      "Eine lokale Haushalts-App",
+      "Kana-Karteikarten für Japanisch"
+    ],
+    "uptimeLabel": "Diese Seite lebt seit",
+    "days": "Tagen",
+    "uptimeSub": "gerechnet ab dem ersten Beitrag",
+    "featured": "Ausgewählte Arbeiten",
+    "latest": "Zuletzt geschrieben",
+    "statWorks": "Projekte",
+    "statMisc": "Notizen",
+    "statNotes": "Lernnotizen",
+    "statDays": "Tage",
+    "heat": "Update-Heatmap",
+    "tags": "Tag-Wolke",
+    "play": "Spielen",
+    "playTitle": "2048 / Snake / Memory",
+    "playSub": "Drei Spiele, handgeschrieben, ohne Abhängigkeiten",
+    "searchHint": "Alles durchsuchen",
+    "worksTitle": "Ausgewählte Arbeiten",
+    "miscTitle": "Notizen",
+    "notesTitle": "Lernnotizen",
+    "viewAll": "Alles ansehen",
+    "ticker": [
+      "Willkommen in meiner Ecke",
+      "Keine Werbung, kein Tracking",
+      "Ctrl/⌘ + K zum Suchen",
+      "Beide Themes von Hand abgestimmt",
+      "Die Spiele warten",
+      "Code schreiben ist Handarbeit"
+    ],
+    "quotes": [
+      {
+        "text": "Kompliziertes einfach aussehen zu lassen, ist die eigentliche Arbeit.",
+        "by": "irgendwann nachts"
+      },
+      {
+        "text": "Erst zum Laufen bringen, dann schön machen.",
+        "by": "nach dem achten Umbau"
+      },
+      {
+        "text": "Kleine Dinge bauen. Sie fertig machen.",
+        "by": "Notiz an mich"
+      }
+    ],
+    "statGames": "Spiele",
+    "statGallery": "Galerie",
+    "galleryTitle": "Galerie",
+    "gallerySub": "Sechs Pixel ohne Zweck. Klicken zum Vergrößern.",
+    "musicTitle": "Musik",
+    "musicSub": "Drei Loops, live synthetisiert.",
+    "musicCta": "Player öffnen",
+    "gateAside": "WIEDER NACHTS"
+  },
+  "works": {
+    "tabApps": "Software",
+    "tabGames": "Spiele",
+    "leadGames": "Kleine Sachen, die direkt im Browser laufen. Mit Tasten oder Daumen.",
+    "playCta": "Eine Runde",
+    "eyebrow": "Portfolio",
+    "title": "Was ich gebaut habe",
+    "lead": "Jedes Projekt lebt noch, der Code ist meist offen.",
+    "all": "Alle",
+    "year": "Jahr",
+    "role": "Rolle",
+    "stack": "Stack",
+    "link": "Link",
+    "visit": "Zum Projekt",
+    "prev": "Zurück",
+    "next": "Weiter"
+  },
+  "notes": {
+    "eyebrow": "Lernnotizen",
+    "title": "Lernnotizen",
+    "lead": "Für mein zukünftiges Ich geschrieben — und für dich lesbar.",
+    "read": "Lesen"
+  },
+  "note": {
+    "min": "Min.",
+    "toc": "Inhalt",
+    "top": "Nach oben"
+  },
+  "misc": {
+    "eyebrow": "Notizen",
+    "title": "Notizen",
+    "lead": "Ich schreibe, worauf ich Lust habe. Struktur verspreche ich nicht."
+  },
+  "archive": {
+    "eyebrow": "Archiv",
+    "title": "Alles auf einmal",
+    "lead": "Neuestes zuerst — die ganze Seite auf einer Seite."
+  },
+  "tags": {
+    "eyebrow": "Tags",
+    "title": "Tags",
+    "lead": "Alles, nach Interesse gebündelt."
+  },
+  "games": {
+    "eyebrow": "Spielwiese",
+    "title": "Kurze Pause",
+    "lead": "Drei kleine Spiele. Tastatur oder Daumen — Punkte bleiben im Browser.",
+    "tab2048": "2048",
+    "tabSnake": "Snake",
+    "tabMemory": "Memory",
+    "score": "Punkte",
+    "best": "Bestwert",
+    "moves": "Züge",
+    "time": "Zeit",
+    "restart": "Neu starten",
+    "hint2048": "Pfeiltasten oder WASD schieben die Kacheln, gleiche Zahlen verschmelzen",
+    "hintSnake": "Pfeiltasten lenken, ein Funke macht dich länger",
+    "hintMemory": "Finde alle Paare, wenige Züge sind besser"
+  },
+  "about": {
+    "kicker": "Über mich",
+    "kickerPage": "Über mich",
+    "title": "Hi, ich bin JujuMLQwQ",
+    "lead": "Indie-Entwickler, der Interfaces mit Puls mag.",
+    "cta": "Melde dich",
+    "skillsTitle": "Fähigkeiten",
+    "findTitle": "Kontakt",
+    "statusTitle": "Status"
+  },
+  "gallery": {
+    "eyebrow": "Galerie",
+    "title": "Pixel bei Nacht",
+    "lead": "Kein Kunde, kein Briefing — nur das Licht im Kopf, auf einem Bild festgehalten.",
+    "hint": "Klicken zum Vergrößern, Pfeiltasten blättern, Esc schließt."
+  },
+  "music": {
+    "eyebrow": "Musik",
+    "title": "Klang beim Tippen",
+    "lead": "Drei Loops, live in WebAudio synthetisiert. Keine Audiodateien, kein Netz.",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "volume": "Laut",
+    "note": "Alles wird lokal synthetisiert. Ton erst nach einem Klick — das ist eine Browserregel, kein Fehler.",
+    "playing": "läuft",
+    "paused": "pausiert"
+  },
+  "seo": {
+    "galleryDesc": "Ziellose Pixelarbeit bei Nacht.",
+    "musicDesc": "Drei in WebAudio synthetisierte Loops.",
+    "homeDesc": "JujuMLQwQ persönlich: Projekte, Notizen, eine Galerie, Musik und drei spielbare Minispiele.",
+    "worksDesc": "Portfolio: Desktop-Tools, statische Seiten und Frontend-Experimente.",
+    "miscDesc": "Notizen zu Technik, Ästhetik und nutzlosen Ideen.",
+    "notesDesc": "Lernnotizen, beim Lernen liegen geblieben.",
+    "archiveDesc": "Alles nach Datum archiviert.",
+    "tagsDesc": "Alles nach Tags durchsuchen.",
+    "gamesDesc": "Drei Spiele ohne Abhängigkeiten: 2048, Snake und Memory.",
+    "aboutDesc": "Über JujuMLQwQ: Indie-Entwickler für Interfaces und kleine Werkzeuge."
+  },
+  "search": {
+    "placeholder": "Projekte, Notizen, Lernnotizen suchen…",
+    "empty": "Nichts gefunden. Anderes Wort?",
+    "hint": "Enter öffnet · Esc schließt"
+  },
+  "footer": {
+    "note": "HTML/CSS/JS von Hand. Kein Framework, kein Tracking.",
+    "navTitle": "Navigation",
+    "findTitle": "Kontakt",
+    "built": "Gebaut",
+    "madeWith": "mit einem Generator ohne Abhängigkeiten"
+  },
+  "notfound": {
+    "title": "Diese Seite hat sich verlaufen",
+    "text": "Der Link ist alt, oder ich habe die Datei verschoben.",
+    "cta": "Zur Startseite"
+  },
+  "mascot": {
+    "name": "Kujira",
+    "hint": "Ich bin Kujira. Klick mich zum Reden, zieh mich weg, Doppelklick für eine neue Pose.",
+    "close": "Maskottchen ausblenden",
+    "lines": [
+      "Ich baue diese Seite immer noch um. Version habe ich verloren.",
+      "Strg / ⌘ + K durchsucht die ganze Seite.",
+      "Blins ab und zu, deine Augen danken es dir.",
+      "Auf der Arbeitsseite liegen vier Projekte. Such dir eins aus.",
+      "Die Notizen liest kaum jemand. Ich mag sie trotzdem.",
+      "Nebenbei: hier gibt es drei kleine Spiele.",
+      "Du darfst mich auch woanders hinziehen."
+    ]
+  },
+  "software": {
+    "eyebrow": "Portfolio",
+    "title": "Was ich gebaut habe",
+    "lead": "Jedes Projekt lebt noch. Der Quellcode ist meist offen.",
+    "crumb": "Arbeiten"
+  },
+  "ui": {
+    "cat": "Kategorie",
+    "year": "Jahr",
+    "info": "Info",
+    "role": "Rolle",
+    "stack": "Stack",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "projects": "Projekte · alles allein",
+    "posts": "Beiträge",
+    "years": "Jahr",
+    "note": "Notiz",
+    "misc": "Essay",
+    "skills": "Fähigkeiten",
+    "now": "Jetzt",
+    "enter": "Eintreten",
+    "tags": [
+      "Design",
+      "Frontend",
+      "Spiele",
+      "Rust",
+      "Pixel",
+      "Bastelei"
+    ]
+  },
+  "novel": {
+    "eyebrow": "fiktion · kurzgeschichten",
+    "title": "Das Geschichtenregal",
+    "lead": "Kurzgeschichten, spät in der Nacht geschrieben. Sie lösen nichts — sie halten dir nur ein bisschen Gesellschaft.",
+    "shelf": "Regal",
+    "read": "Lesen",
+    "back": "Zurück zum Regal",
+    "words": "Wörter",
+    "crumb": "Geschichten",
+    "chapter": "Kapitel",
+    "readMin": "ca.",
+    "min": "Min.",
+    "foot": "Geschichten enden, aber die geliebten bleiben."
+  }
+}

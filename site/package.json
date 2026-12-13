@@ -1,0 +1,13 @@
+{
+  "name": "yg-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency static portfolio/blog generator (zh/en/ja/ru/de, light/dark).",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "build": "node build.mjs",
+    "new": "node new.mjs",
+    "admin": "node admin/server.mjs"
+  }
+}

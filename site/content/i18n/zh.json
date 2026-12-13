@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "brandSub": "独立开发者",
+    "home": "首页",
+    "works": "作品",
+    "misc": "杂谈",
+    "notes": "笔记",
+    "archive": "归档",
+    "tags": "标签",
+    "games": "小游戏",
+    "about": "关于",
+    "status": "在线 · 可接活",
+    "search": "搜索",
+    "theme": "换肤",
+    "menu": "菜单",
+    "gallery": "画廊",
+    "music": "音乐",
+    "skip": "跳到正文",
+    "novel": "小说"
+  },
+  "hero": {
+    "badge": "第 3 年 · 独立开发中",
+    "title": "我把<em>想法</em><br>做成能跑的东西",
+    "lead": "这里是我的作品、杂谈和一堆小玩具。白天写界面，晚上写小游戏，偶尔写点没人看的废话。",
+    "cta1": "看作品",
+    "cta2": "随便逛逛",
+    "scroll": "往下看",
+    "types": [
+      "独立开发者",
+      "界面爱好者",
+      "小游戏制造机",
+      "深夜写代码的人"
+    ]
+  },
+  "home": {
+    "gateEnter": "进入",
+    "gateHint": "软件、游戏、音乐、小说、笔记、画廊，都在里面。",
+    "gateRole": "独立开发者 · 界面与交互",
+    "gateLoc": "中国",
+    "gateSign": "只是去尽力做自己想做的事。如果有一天全部做完，那该多好。",
+    "gateFoot": "每天在长",
+    "nowLabel": "现在",
+    "nowOpen": "正在做",
+    "nowList": [
+      "重写这个博客的动效",
+      "一个本地优先的记账工具",
+      "五十音的日文卡片"
+    ],
+    "uptimeLabel": "这个站已经活了",
+    "days": "天",
+    "uptimeSub": "从第一篇内容算起",
+    "featured": "精选作品",
+    "latest": "最近在写",
+    "statWorks": "作品",
+    "statMisc": "杂谈",
+    "statNotes": "笔记",
+    "statDays": "天",
+    "heat": "更新热力图",
+    "tags": "标签云",
+    "play": "玩一下",
+    "playTitle": "2048 / 贪吃蛇 / 记忆翻牌",
+    "playSub": "三个小游戏，纯手写，零依赖",
+    "searchHint": "全站搜索",
+    "worksTitle": "精选作品",
+    "miscTitle": "杂谈",
+    "notesTitle": "笔记",
+    "viewAll": "查看全部",
+    "ticker": [
+      "欢迎来到我的小站",
+      "这里没有广告也没有统计脚本",
+      "按 Ctrl/⌘ + K 可以搜索",
+      "深浅色都调过了",
+      "小游戏在等你",
+      "写代码是体力活"
+    ],
+    "quotes": [
+      {
+        "text": "把复杂的东西做得看起来简单，是最难的部分。",
+        "by": "某个深夜"
+      },
+      {
+        "text": "先让它跑起来，再让它好看。",
+        "by": "改了八遍之后"
+      },
+      {
+        "text": "做小东西，做完为止。",
+        "by": "自勉"
+      }
+    ],
+    "statGames": "游戏",
+    "statGallery": "画廊",
+    "galleryTitle": "画廊",
+    "gallerySub": "六张没有目的的像素，点开能放大。",
+    "musicTitle": "音乐",
+    "musicSub": "三条现场合成的循环，不联网。",
+    "musicCta": "打开播放器",
+    "gateAside": "今晚也在"
+  },
+  "works": {
+    "tabApps": "软件",
+    "tabGames": "游戏",
+    "leadGames": "能直接在浏览器里玩的小东西，键盘和手指都行。",
+    "playCta": "去玩一局",
+    "eyebrow": "作品集",
+    "title": "做过的东西",
+    "lead": "每个项目都还在，源码大多公开。",
+    "all": "全部",
+    "year": "年份",
+    "role": "角色",
+    "stack": "技术",
+    "link": "链接",
+    "visit": "去项目主页",
+    "prev": "上一个",
+    "next": "下一个"
+  },
+  "notes": {
+    "eyebrow": "笔记",
+    "title": "学习笔记",
+    "lead": "写给未来的自己，顺便也给你看。",
+    "read": "阅读"
+  },
+  "note": {
+    "min": "分钟",
+    "toc": "目录",
+    "top": "回到顶部"
+  },
+  "misc": {
+    "eyebrow": "杂谈",
+    "title": "杂谈",
+    "lead": "想什么写什么，不保证体系。"
+  },
+  "archive": {
+    "eyebrow": "归档",
+    "title": "全部内容",
+    "lead": "按时间倒序，一页看完这个站。"
+  },
+  "tags": {
+    "eyebrow": "标签",
+    "title": "标签",
+    "lead": "按兴趣串起来的内容。"
+  },
+  "games": {
+    "eyebrow": "小游戏",
+    "title": "玩一会儿",
+    "lead": "三个小游戏，键盘和手指都能玩，分数存在浏览器里。",
+    "tab2048": "2048",
+    "tabSnake": "贪吃蛇",
+    "tabMemory": "记忆翻牌",
+    "score": "分数",
+    "best": "最高分",
+    "moves": "步数",
+    "time": "用时",
+    "restart": "重新开始",
+    "hint2048": "方向键或 WASD 滑动方块，相同数字会合并",
+    "hintSnake": "方向键控制方向，吃到光点会变长",
+    "hintMemory": "找出所有配对，步数越少越好"
+  },
+  "about": {
+    "kicker": "关于我",
+    "kickerPage": "关于我",
+    "title": "你好，我是 JujuMLQwQ",
+    "lead": "独立开发者，喜欢把界面做得有点动静。",
+    "cta": "联系我",
+    "skillsTitle": "技能",
+    "findTitle": "找我",
+    "statusTitle": "状态"
+  },
+  "gallery": {
+    "eyebrow": "画廊",
+    "title": "夜间像素",
+    "lead": "没有客户、没有需求，只是把脑子里那点光留在图上。",
+    "hint": "点开看大图，左右方向键换一张，Esc 退出。"
+  },
+  "music": {
+    "eyebrow": "音乐",
+    "title": "写代码时的声场",
+    "lead": "三个用 WebAudio 现场合成的循环片段。没有音频文件，也不联网。",
+    "prev": "上一首",
+    "next": "下一首",
+    "play": "播放",
+    "pause": "暂停",
+    "volume": "音量",
+    "note": "所有声音都在浏览器本地合成。第一次按下播放才会有声音——这是浏览器的规矩，不是 bug。",
+    "playing": "播放中",
+    "paused": "已暂停"
+  },
+  "seo": {
+    "galleryDesc": "一些没有目的的夜间像素作品。",
+    "musicDesc": "用 WebAudio 合成的三个循环片段。",
+    "homeDesc": "JujuMLQwQ 的个人站：作品、杂谈、笔记、画廊和音乐，还有三个能玩的小游戏。",
+    "worksDesc": "作品集：桌面工具、静态站点和前端实验。",
+    "miscDesc": "杂谈：技术、审美和没什么用的想法。",
+    "notesDesc": "笔记：学习过程中留下的东西。",
+    "archiveDesc": "全部内容按时间归档。",
+    "tagsDesc": "按标签浏览全部内容。",
+    "gamesDesc": "三个零依赖的小游戏：2048、贪吃蛇、记忆翻牌。",
+    "aboutDesc": "关于 JujuMLQwQ：独立开发者，做界面，也做小工具。"
+  },
+  "search": {
+    "placeholder": "搜作品、杂谈、笔记…",
+    "empty": "没找到，换个词试试？",
+    "hint": "回车打开 · Esc 关闭"
+  },
+  "footer": {
+    "note": "手写 HTML/CSS/JS，没有框架，也没有跟踪脚本。",
+    "navTitle": "导航",
+    "findTitle": "找到我",
+    "built": "构建于",
+    "madeWith": "零依赖静态生成器"
+  },
+  "notfound": {
+    "title": "这页走丢了",
+    "text": "链接可能过期了，或者我把文件挪走了。",
+    "cta": "回首页"
+  },
+  "mascot": {
+    "name": "小鲸",
+    "hint": "我是小鲸。点我说话，拖我挪个位置，双击换姿势。",
+    "close": "收起看板娘",
+    "lines": [
+      "今天也在改这个站，改到第几版我忘了。",
+      "Ctrl / ⌘ + K 可以搜全站，试试？",
+      "别看太久屏幕，眨眨眼。",
+      "作品那页有四个项目，随便点一个。",
+      "杂谈里写的都是没人看的东西，但我喜欢。",
+      "小游戏页面……你打过 2048 吗？",
+      "拖我到别的地方也行，我不会生气。"
+    ]
+  },
+  "software": {
+    "eyebrow": "作品集",
+    "title": "做过的软件",
+    "lead": "每个项目都还在，源码大多公开。",
+    "crumb": "软件"
+  },
+  "ui": {
+    "cat": "类别",
+    "year": "年份",
+    "info": "信息",
+    "role": "角色",
+    "stack": "技术栈",
+    "prev": "上一项",
+    "next": "下一项",
+    "projects": "个项目 · 全部一个人做完",
+    "posts": "篇",
+    "years": "个年份",
+    "note": "笔记",
+    "misc": "随笔",
+    "skills": "技能",
+    "now": "现在",
+    "enter": "进入",
+    "tags": [
+      "设计",
+      "前端",
+      "游戏",
+      "Rust",
+      "像素",
+      "折腾"
+    ]
+  },
+  "novel": {
+    "eyebrow": " fiction · 短篇",
+    "title": "故事收藏夹",
+    "lead": "一些写在深夜里的短篇。它们不解决任何问题，只是陪你待一会儿。",
+    "shelf": "书架",
+    "read": "开始阅读",
+    "back": "回书架",
+    "words": "字",
+    "crumb": "小说",
+    "chapter": "章节",
+    "readMin": "约",
+    "min": "分钟",
+    "foot": "故事会讲完，但喜欢的故事会留下来。"
+  }
+}

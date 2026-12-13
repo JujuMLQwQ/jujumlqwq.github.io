@@ -1,0 +1,28 @@
+{
+  "brand": "Juju",
+  "brandSub": "独立开发者",
+  "name": "JujuMLQwQ",
+  "role": "独立开发者 · 界面与交互",
+  "location": "中国",
+  "email": "jujuawa@qq.com",
+  "signature": "只是去尽力做自己想做的事。如果有一天全部做完，那该多好。",
+  "site": "https://jujumlqwq.github.io",
+  "base": "",
+  "themeColor": "#07070c",
+  "startDate": "2024-03-01",
+  "timezone": "Asia/Shanghai",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JujuMLQwQ"
+    },
+    {
+      "label": "Bilibili",
+      "url": "https://space.bilibili.com/1756877573"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:jujuawa@qq.com"
+    }
+  ]
+}

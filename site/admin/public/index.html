@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Juju · 控制台</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="admin-stickers" aria-hidden="true">
+  <span class="ast ast-star">✦</span>
+  <span class="ast ast-heart">♥</span>
+  <span class="ast ast-cloud">☁</span>
+  <span class="ast ast-flower">✿</span>
+  <span class="ast ast-candy">✧</span>
+  <span class="ast ast-paw">♡</span>
+</div>
+
+<!-- 登录 -->
+<section id="login" class="login">
+  <div class="login-bg"><i></i><i></i><i></i></div>
+  <form id="login-form" class="login-card" autocomplete="off">
+    <div class="login-logo"><span>J</span></div>
+    <h1>欢迎回来<span class="accent">.</span></h1>
+    <p class="muted">Juju Studio · 本地内容控制台</p>
+    <label class="lab"><span>访问密码</span><input id="password" type="password" autocomplete="current-password" required autofocus placeholder="输入密码"></label>
+    <button class="btn grad wide" type="submit">进入控制台 <b>→</b></button>
+    <p class="err" id="login-err"></p>
+    <p class="muted tiny">仅本机可访问 · 密码以 scrypt 哈希保存在 <code>admin/.auth.json</code><br>忘记密码：删除该文件后重启后台即可重置。</p>
+  </form>
+</section>
+
+<div id="app" class="app" hidden>
+  <!-- 顶栏 -->
+  <header class="top">
+    <div class="top-brand"><span class="mark">J</span><span class="tb-title"><b>Juju</b><i>STUDIO CONSOLE</i></span><span class="tag" id="site-host">127.0.0.1</span></div>
+    <span class="grow"></span>
+    <span class="chip status" id="status"><i></i>就绪</span>
+    <button class="btn ghost" id="btn-preview">◈ 预览</button>
+    <button class="btn grad" id="btn-build">⚡ 构建站点</button>
+    <button class="btn ghost icon-only" id="btn-logout" title="退出">⏻</button>
+  </header>
+
+  <div class="shell">
+    <!-- 侧栏 -->
+    <nav class="rail">
+      <p class="rail-title">内容管理</p>
+      <button class="rail-item" data-kind="works"><i>◈</i><span>软件作品</span><span class="n" data-n="works"></span></button>
+      <button class="rail-item" data-kind="novels"><i>✦</i><span>小说故事</span><span class="n" data-n="novels"></span></button>
+      <button class="rail-item" data-kind="notes"><i>✎</i><span>笔记</span><span class="n" data-n="notes"></span></button>
+      <button class="rail-item" data-kind="misc"><i>✺</i><span>杂谈</span><span class="n" data-n="misc"></span></button>
+      <p class="rail-title">页面</p>
+      <button class="rail-item" data-view="about"><i>◎</i><span>关于页</span></button>
+      <p class="rail-title">系统</p>
+      <button class="rail-item" data-view="settings"><i>⚙</i><span>站点设置</span></button>
+      <div class="rail-foot"><i class="dot"></i><span>仅本机 · 127.0.0.1:4399</span></div>
+    </nav>
+
+    <!-- 列表 -->
+    <aside class="listpane" id="listpane">
+      <div class="list-head"><span id="list-title">软件作品</span><span class="muted" id="list-count"></span></div>
+      <div class="list" id="list"></div>
+      <div class="newrow"><input id="new-slug" placeholder="新 slug，如 my-story" autocomplete="off" spellcheck="false"><button class="btn ghost" id="create">＋ 新建</button></div>
+    </aside>
+
+    <!-- 主区 -->
+    <main class="main">
+      <!-- 内容编辑 -->
+      <section id="view-content" class="view">
+        <div class="doc-head">
+          <div class="doc-id"><p class="doc-label">DOCUMENT</p><h2 id="doc-title">选一条内容</h2><p class="path" id="path"></p></div>
+          <span class="grow"></span>
+          <a class="btn ghost" id="doc-open" target="_blank" rel="noopener" hidden>看页面 ↗</a>
+        </div>
+        <div class="langs" id="langs"></div>
+        <div class="fields" id="fields"></div>
+        <label class="block"><span>正文 · Markdown</span><textarea id="body" spellcheck="false" placeholder="## 小标题&#10;&#10;段落……"></textarea></label>
+        <div class="actions">
+          <button class="btn grad" id="save">✓ 保存</button>
+          <button class="btn danger" id="del">删除此语言</button>
+          <span class="grow"></span>
+          <span class="muted" id="msg"></span>
+        </div>
+      </section>
+
+      <!-- 关于页 -->
+      <section id="view-about" class="view" hidden>
+        <div class="doc-head">
+          <div class="doc-id"><p class="doc-label">STATIC PAGE</p><h2>关于页</h2><p class="path">content/about.&lt;lang&gt;.md · 每种语言一份</p></div>
+          <span class="grow"></span>
+          <a class="btn ghost" id="about-open" target="_blank" rel="noopener">看页面 ↗</a>
+        </div>
+        <div class="langs" id="about-langs"></div>
+        <div class="fields" id="about-fields"></div>
+        <label class="block"><span>正文 · Markdown</span><textarea id="about-body" spellcheck="false"></textarea></label>
+        <div class="actions">
+          <button class="btn grad" id="about-save">✓ 保存</button>
+          <span class="grow"></span><span class="muted" id="about-msg"></span>
+        </div>
+      </section>
+
+      <!-- 设置 -->
+      <section id="view-settings" class="view" hidden>
+        <div class="doc-head">
+          <div class="doc-id"><p class="doc-label">CONFIG</p><h2>站点设置</h2><p class="path">content/site.json</p></div>
+          <span class="grow"></span>
+          <button class="btn grad" id="settings-save">✓ 保存设置</button>
+        </div>
+        <div class="fields" id="settings-fields">
+          <label><span>品牌字</span><input data-s="brand" placeholder="Juju"></label>
+          <label><span>副标题</span><input data-s="brandSub" placeholder="独立开发者"></label>
+          <label><span>姓名</span><input data-s="name"></label>
+          <label><span>身份</span><input data-s="role"></label>
+          <label><span>所在地</span><input data-s="location"></label>
+          <label><span>邮箱</span><input data-s="email"></label>
+          <label><span>站点地址</span><input data-s="site" placeholder="https://example.github.io"></label>
+          <label><span>子路径 base</span><input data-s="base" placeholder="留空=根目录"></label>
+          <label><span>主题色</span><span class="colorrow"><i class="swatch" id="theme-swatch"></i><input data-s="themeColor" class="hexinput" placeholder="#06060f" spellcheck="false"></span></label>
+          <label><span>开始日期</span><input data-s="startDate" type="date"></label>
+          <label><span>时区</span><input data-s="timezone" placeholder="Asia/Shanghai"></label>
+        </div>
+        <label class="block"><span>签名（封面大字下方那句）</span><textarea class="short" data-s="signature"></textarea></label>
+        <label class="block"><span>社交链接 · 一行一个，格式：名称 | URL</span><textarea class="short" id="settings-links" spellcheck="false" placeholder="GitHub | https://github.com/you&#10;Bilibili | https://space.bilibili.com/123"></textarea></label>
+        <div class="actions"><span class="muted" id="settings-msg"></span></div>
+
+        <div class="split">
+          <div class="panel">
+            <h3>修改密码</h3>
+            <p class="muted">改完后所有会话失效，需用新密码重新登录。</p>
+            <label class="lab"><span>当前密码</span><input id="pw-old" type="password" autocomplete="current-password"></label>
+            <label class="lab"><span>新密码（至少 8 位）</span><input id="pw-new" type="password" autocomplete="new-password"></label>
+            <label class="lab"><span>再输一次</span><input id="pw-new2" type="password" autocomplete="new-password"></label>
+            <button class="btn ghost" id="pw-save">更新密码</button>
+            <p class="muted" id="pw-msg"></p>
+          </div>
+          <div class="panel">
+            <h3>最近备份</h3>
+            <p class="muted">每次保存/删除前自动备份，保留最近 80 份。</p>
+            <div class="backups" id="backups"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 构建输出 -->
+  <section class="console" id="console" hidden>
+    <div class="console-head"><b>▸ 构建输出</b><span class="muted" id="console-meta"></span><span class="grow"></span><button class="btn ghost sm" id="console-close">收起</button></div>
+    <pre id="console-log"></pre>
+  </section>
+
+  <div id="toast" class="toast" hidden></div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

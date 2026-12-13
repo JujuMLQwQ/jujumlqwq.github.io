@@ -1,0 +1,21 @@
+# 本地浏览器配置、调试目录与 WorkBuddy 工作区数据
+/.*
+!/.github/
+!/.gitignore
+
+# 调试截图
+shots/
+*.log
+.DS_Store
+Thumbs.db
+
+# 旧版目录（不参与构建，仅本地留档）
+/assets/
+/content/
+/src/
+/博客建站-从零到上线.md
+
+# 构建产物与后台本地状态（产物由 Actions 生成并发布）
+site/dist/
+site/admin/.auth.json
+site/admin/.backups/
