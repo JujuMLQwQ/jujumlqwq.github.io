@@ -46,6 +46,7 @@ function copyDir(src, dst) {
 }
 function copyAssets() {
   copyDir(path.join(ASSETS, 'img'), path.join(DIST, 'assets', 'img'))
+  copyDir(path.join(ASSETS, 'fonts'), path.join(DIST, 'assets', 'fonts'))
   fs.mkdirSync(path.join(DIST, 'assets', 'css'), { recursive: true })
   fs.mkdirSync(path.join(DIST, 'assets', 'js'), { recursive: true })
   fs.copyFileSync(path.join(ASSETS, 'css', 'site.css'), path.join(DIST, 'assets', 'css', 'site.css'))

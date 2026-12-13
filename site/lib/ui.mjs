@@ -155,8 +155,9 @@ export function head(o) {
     '<link rel="canonical" href="' + esc(canonical) + '">\n' + alts + '\n' +
     '<link rel="icon" href="' + BASE + '/assets/img/favicon-32.png" sizes="32x32">\n' +
     '<link rel="apple-touch-icon" href="' + BASE + '/assets/img/apple-touch-icon.png">\n' +
-    '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&family=Zen+Maru+Gothic:wght@500;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">\n' +
+    // 字体本地自托管：首屏不再等待外部 CSS，避免字体换回退造成文字瞬间缩放
+    '<link rel="preload" href="' + BASE + '/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>\n' +
+    '<link rel="preload" href="' + BASE + '/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<meta property="og:type" content="' + (o.kind === 'note' || o.kind === 'work' || o.kind === 'novel' ? 'article' : 'website') + '">\n' +
     '<meta property="og:title" content="' + esc(title) + '">\n<meta property="og:description" content="' + esc(desc) + '">\n' +
     '<meta property="og:image" content="' + og + '">\n<meta name="twitter:card" content="summary_large_image">\n' +

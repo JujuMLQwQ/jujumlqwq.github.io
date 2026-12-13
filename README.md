@@ -8,6 +8,7 @@
 [![Forks](https://img.shields.io/github/forks/JujuMLQwQ/jujumlqwq.github.io?color=8B5CF6&label=forks)](https://github.com/JujuMLQwQ/jujumlqwq.github.io/network/members)
 [![Pages](https://img.shields.io/github/actions/workflow/status/JujuMLQwQ/jujumlqwq.github.io/pages.yml?branch=main&label=pages)](https://github.com/JujuMLQwQ/jujumlqwq.github.io/actions/workflows/pages.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fjujumlqwq.github.io&label=website)](https://jujumlqwq.github.io)
+[![Release](https://img.shields.io/github/v/release/JujuMLQwQ/jujumlqwq.github.io?color=7C5CFF&label=release)](https://github.com/JujuMLQwQ/jujumlqwq.github.io/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-2F81F7)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-63CDAE)](site/package.json)
 [![Platform](https://img.shields.io/badge/platform-static%20site-FF8FB1)](https://pages.github.com/)
@@ -28,6 +29,7 @@
 | 内容 | 7 个软件、3 篇小说、5 篇笔记，均可后台可视化编辑 |
 | 语言 | zh / en / ja / ru / de 五语，`hreflang` 与语言路径自动生成 |
 | 交互 | 全站搜索、主题切换、2048 / 贪吃蛇 / 记忆翻牌、WebAudio 合成播放器、画廊灯箱、看板娘 |
+| 字体 | 三款可变字体本地自托管 + preload，零外部字体请求，首屏文字不跳变 |
 | 后台 | 仅绑定 `127.0.0.1` 的本地控制台，CSRF + scrypt + 路径白名单 + 自动备份 |
 | 质量 | 151 个 HTML：坏链 0、失效锚点 0、重复 ID 0、产物无 `undefined` / `NaN` |
 
@@ -53,6 +55,8 @@
 - **真·零依赖**：生成器只使用 Node 内置 `fs` / `path`，前台没有 React / Vue / jQuery，也没有 CDN 脚本。
 - **五语不是摆设**：导航、页头、卡片、看板娘台词均有对应词条；缺失词条回落到中文兜底，不会出现空白。
 - **搜索覆盖全站**：每页内嵌同一份索引，在任意页面按 `Ctrl/⌘ + K` 或 `/` 都能搜到软件、小说和笔记。
+- **字体不跳变**：Baloo 2 / Nunito / JetBrains Mono 以 woff2 随站托管并预加载，`font-display:optional` 保证首屏文字不会在中途因字体到位而突然缩放；同时不再请求 Google Fonts。
+- **后退不白屏**：点击站内链接的淡出状态会在 `pagehide` 与 bfcache 恢复时清理，浏览器返回按钮不会把透明页面带回来。
 - **动画可降级**：`prefers-reduced-motion` 与 `?static` 下关闭循环动画、粒子与自定义光标，静态内容始终可见。
 - **首屏不闪跳**：首屏元素直接保持可见，只有进入视口后的下方内容才播放入场动画。
 - **看板娘**：跟随鼠标、单击说话、拖拽换位、双击换姿势、冒心心、闲置打盹，状态记在 `localStorage`。
@@ -108,7 +112,7 @@ node tools/check-structure.mjs
 │   │   ├── ui.mjs              head / 顶栏 / 页脚 / 贴纸 / 搜索数据 / 页面骨架
 │   │   └── pages.mjs           封面、主页、各栏目、文章与 404 的 markup
 │   ├── content/                站点配置与五语 Markdown 内容
-│   ├── src/assets/             site.css 与六个原生脚本
+│   ├── src/assets/             site.css、六个原生脚本与本地字体
 │   ├── admin/                  本地控制台（server.mjs + public/）
 │   ├── tools/                  死链与结构审计
 │   └── dist/                   构建产物（生成，不入库）

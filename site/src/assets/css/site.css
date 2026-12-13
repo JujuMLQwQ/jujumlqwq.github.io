@@ -4,6 +4,14 @@
    保留 v2 全部类名与 DOM 契约，仅整体替换视觉语言
    ========================================================================== */
 
+/* ---------- 0. 本地字体 ----------
+ * 自托管可变字体 + preload：不再等待外部 CSS。
+ * font-display:optional 表示首屏若未就绪就直接用回退字体，绝不在中途换字造成“突然变小”。
+ */
+@font-face{font-family:"Baloo 2";src:url("/assets/fonts/baloo2-latin.woff2") format("woff2");font-style:normal;font-weight:500 800;font-display:optional}
+@font-face{font-family:"Nunito";src:url("/assets/fonts/nunito-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:optional}
+@font-face{font-family:"JetBrains Mono";src:url("/assets/fonts/jetbrainsmono-latin.woff2") format("woff2");font-style:normal;font-weight:400 600;font-display:optional}
+
 /* ---------- 1. tokens ---------- */
 :root {
   --bg: #fff8fc; --bg2: #fdf1f9;
@@ -687,7 +695,7 @@ body.page-gate{overflow:hidden}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes twinkle{0%,100%{opacity:.4;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@keyframes gateIn{from{opacity:0;transform:translateY(30px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes gateIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
 @keyframes navIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes popIn{from{opacity:0;transform:scale(.9) translateY(-8px)}to{opacity:1;transform:scale(1) translateY(0)}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}

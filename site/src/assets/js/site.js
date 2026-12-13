@@ -214,7 +214,8 @@
       if (document.hidden) cancelAnimationFrame(raf); else start();
     });
     return {
-      setTheme: function (t) { light = t === 'light'; }
+      setTheme: function (t) { light = t === 'light'; },
+      restore: function () { if (!reduce && !STATIC) start(); }
     };
   })();
 
@@ -269,6 +270,29 @@
       io.observe(el);
     });
   }
+
+  /* ---------- bfcache 返回恢复 ----------
+   * 点击站内链接时给 <html> 加了 is-leaving（opacity:0）。
+   * 浏览器“后退”会从 bfcache 直接恢复这份带 is-leaving 的 DOM，
+   * 脚本不会重跑，于是整页保持透明——看起来就是白屏。
+   * pageshow.persisted 为 true 时清理所有离场/模态残留状态。
+   */
+  // 双重保险：离场入库前就清掉透明状态，bfcache 里存的已是干净 DOM
+  window.addEventListener('pagehide', function () {
+    root.classList.remove('is-leaving')
+    document.body.style.overflow = ''
+  })
+
+  window.addEventListener('pageshow', function (e) {
+    if (!e.persisted) return
+    root.classList.remove('is-leaving')
+    document.body.style.overflow = ''
+    if (layer) layer.hidden = true
+    if (enter) enter.style.transform = ''
+    if (cursor) { cursor.classList.remove('is-on'); cursor.style.transform = '' }
+    if (typeof tick === 'function') tick()
+    if (starField && starField.restore) starField.restore()
+  })
 
   /* ---------- 磁吸按钮（封面进入） ---------- */
   if (enter && window.matchMedia('(hover: hover)').matches && !reduce) {
