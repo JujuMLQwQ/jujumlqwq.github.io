@@ -127,6 +127,12 @@ node tools/check-structure.mjs
 
 ![画廊](docs/shot-gallery.png)
 
+## 支持一下
+
+如果这个项目帮你省下了折腾的时间，欢迎扫码赞赏。金额随意，心意最重要；项目会继续免费开源。
+
+![赞赏二维码](docs/reward.png)
+
 ## 开源协议
 
 MIT License，详见 [LICENSE](LICENSE)。可以自由使用、修改、分发，也可用于商业项目，只需保留版权声明与许可证原文。

@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const IMG = path.join(ROOT, 'src', 'assets', 'img')
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-const PORT = 9478
-const proc = spawn(CHROME, ['--headless=new','--no-sandbox','--disable-gpu','--disable-crash-reporter','--disable-breakpad','--hide-scrollbars','--force-device-scale-factor=1','--remote-debugging-port='+PORT,'--user-data-dir='+path.join(ROOT,'.prof-logo'),'--window-size=600,600','about:blank'], { stdio: 'ignore' })
+const PORT = 9481
+const proc = spawn(CHROME, ['--headless=new','--no-sandbox','--disable-gpu','--disable-crash-reporter','--disable-breakpad','--hide-scrollbars','--force-device-scale-factor=1','--remote-debugging-port='+PORT,'--user-data-dir='+path.join(ROOT,'.prof-logo2'),'--window-size=600,600','about:blank'], { stdio: 'ignore' })
 const wait = ms => new Promise(r => setTimeout(r, ms))
 let u = null
 for (let i=0;i<80;i++){ try { const r = await fetch(`http://127.0.0.1:${PORT}/json/list`); const l = await r.json(); const p = l.find(t=>t.type==='page'); if(p){u=p.webSocketDebuggerUrl;break} } catch(e){} await wait(200) }
