@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Juju 软糖星球">
+  <defs>
+    <linearGradient id="jg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9ec4"/>
+      <stop offset=".52" stop-color="#b39ddb"/>
+      <stop offset="1" stop-color="#63cdae"/>
+    </linearGradient>
+    <filter id="js" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#a06e9e" flood-opacity=".3"/>
+    </filter>
+  </defs>
+  <!-- 软糖立体底 -->
+  <rect x="7" y="10" width="50" height="50" rx="17" fill="#c9a6cf" opacity=".45"/>
+  <!-- 主体 -->
+  <rect x="7" y="6" width="50" height="50" rx="17" fill="url(#jg)" stroke="#fff" stroke-width="2.4" filter="url(#js)"/>
+  <!-- 糖霜高光 -->
+  <path d="M17 15 Q24 10 34 11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <!-- 圆润 J 字标 -->
+  <path d="M24 19 H38 V39 Q38 48 29 48 Q23 48 20 43" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- J 顶部小圆点 -->
+  <circle cx="24" cy="19" r="3.6" fill="#ffd472" stroke="#fff" stroke-width="1.6"/>
+  <!-- 小星星 -->
+  <path d="M49 12 l1.6 4.3 4.3 1.6 -4.3 1.6 -1.6 4.3 -1.6-4.3 -4.3-1.6 4.3-1.6z" fill="#ffd472" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

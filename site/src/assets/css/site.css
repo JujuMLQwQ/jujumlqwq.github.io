@@ -143,8 +143,9 @@ main,.topbar,.foot,.search-layer,.mascot,.mascot-restore{position:relative;z-ind
 .tb-inner{width:min(1360px,100%);margin-inline:auto;display:flex;align-items:center;gap:18px;padding:9px 12px 9px 16px;border-radius:100px;background:transparent;border:2px solid transparent;transition:background .4s,border-color .4s,box-shadow .4s}
 .topbar.is-scrolled .tb-inner{background:var(--panel);border-color:var(--line);backdrop-filter:blur(22px) saturate(160%);box-shadow:var(--shadow)}
 .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
-.brand-ava{width:42px;height:42px;border-radius:50%;padding:2px;overflow:hidden;background:var(--grad);box-shadow:0 4px 0 rgba(160,110,150,.18)}
-.brand-ava img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.brand-logo{width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;transition:transform .4s var(--ease)}
+.brand:hover .brand-logo{transform:rotate(-8deg) scale(1.06)}
+.brand-logo img{width:100%;height:100%}
 .brand-txt{display:flex;flex-direction:column;line-height:1.15}
 .brand-txt b{font-family:var(--font-display);font-size:17px}
 .brand-txt i{font:600 10px/1 var(--font-sans);color:var(--dim);font-style:normal;letter-spacing:.05em}
@@ -246,7 +247,8 @@ body.page-gate{overflow:hidden}
 
 .gate-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:3}
 .gate-mark{display:flex;align-items:center;gap:10px}
-.gate-mark img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 0 rgba(160,110,150,.18)}
+.gate-mark img{width:38px;height:38px;filter:drop-shadow(0 4px 0 rgba(160,110,150,.18));transition:transform .4s var(--ease)}
+.gate-mark:hover img{transform:rotate(-8deg) scale(1.06)}
 .gate-mark b{font-family:var(--font-display);font-size:16px}
 .gate-mark span{font:700 9px/1 var(--font-mono);color:var(--dim);letter-spacing:.18em}
 .gate-langs{display:flex;gap:4px;padding:4px;border-radius:100px;border:2px solid var(--line);background:var(--panel);backdrop-filter:blur(12px)}
@@ -688,6 +690,55 @@ body.page-gate{overflow:hidden}
 .mascot.pose-c .mascot-img{transform:translateY(-5px) rotate(-3deg)}
 .mascot-heart{position:absolute;left:50%;top:32%;z-index:3;pointer-events:none;font-size:22px;line-height:1;color:var(--accent);transform:translateX(-50%);animation:heartUp 1.9s var(--ease) forwards}
 @keyframes heartUp{0%{opacity:0;transform:translate(-50%,10px) scale(.5)}20%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--hx,0px)),-86px) scale(1.15)}}
+
+/* ---------- 20.5 一致性归一 ----------
+ * 同一个功能在不同栏目里应当长得一样。这一层把散落在各处的
+ * 标签胶囊 / 卡片 hover / 圆形图标按钮 / 小标题统一到一套规则。
+ * 放在原位规则之后，以相同特异性覆盖，避免改动大量区块样式。
+ */
+
+/* 标签胶囊：分类、标签、技术栈、年份、元数据一律同一尺寸与圆角 */
+.chip,.tl-kind,.s-k,.bk-genre,.wc-stack span,.year-chips span,.nh-meta span{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  padding:6px 12px;border-radius:100px;
+  font:700 10.5px/1.25 var(--font-sans);letter-spacing:.03em;white-space:nowrap;
+  border:1px solid var(--line);background:var(--panel2);color:var(--muted);
+}
+/* 代码类标签保留等宽字体，但尺寸与圆角跟其他标签一致 */
+.wc-stack span,.year-chips span,.s-k{font-family:var(--font-mono);font-weight:600;letter-spacing:.02em}
+/* 强调标签：同一套渐变，不再各栏目各写一套色值 */
+.tl-kind,.bk-genre{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 3px 0 rgba(160,110,150,.18)}
+.tl-kind.is-misc{background:linear-gradient(120deg,#c3a6ff,#8fb8e8);color:#fff}
+/* 小号标签（时间线 / 搜索结果）沿用同一基元，只缩内边距 */
+.tl-tags .chip,.s-k{padding:4px 9px;font-size:10px}
+
+/* 卡片 hover：列表行统一横向位移，网格卡统一纵向位移，取消零散的 rotate */
+.post-row:hover,.tl-row:hover{transform:translateX(6px)}
+.work-card:hover,.novel-mini:hover,.stat-cell:hover,.book-card:hover,.m-item:hover,.sw-card:hover{transform:translateY(-6px)}
+.social:hover,.pn-cell:hover{transform:translateY(-3px)}
+.pill,.status-card .side-status{white-space:nowrap}
+
+/* 圆形图标按钮：同一层级同一尺寸（关闭类 24、操作类 38、主操作 44、灯箱 52） */
+.icon-btn,.nav-menu summary,.wc-visit,.mi-zoom{width:38px;height:38px}
+.wc-visit,.mi-zoom{border-radius:50%}
+.pl-btn,.mascot-restore{width:44px;height:44px}
+.lightbox button{width:52px;height:52px}
+.icon-btn svg,.wc-visit svg,.mi-zoom svg,.pl-btn svg,.lightbox button svg{width:18px;height:18px}
+
+/* 区块小标题：统一字距、字号与字重 */
+.side-block h3,.info-card h3,.toc h3,.about-side .side-card h3,.foot-col h3{
+  font:800 10px/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+}
+
+/* 元信息行：统一字号与颜色 */
+.wc-meta,.bk-foot,.g-stat,.pl-label,.art-kicker,.nh-meta{font:600 11px/1.4 var(--font-mono);letter-spacing:.06em;color:var(--dim)}
+
+/* 链接型按钮（查看全部 / 返回书架 / 阅读）：统一箭头与位移 */
+.sec-more,.bk-read,.back-shelf{gap:7px;font-weight:700;color:var(--muted);transition:color .3s,transform .3s var(--ease)}
+.sec-more svg,.bk-read svg,.back-shelf svg{width:16px;height:16px;transition:transform .3s}
+.sec-more:hover,.bk-read:hover{color:var(--accent)}
+.sec-more:hover svg,.bk-read:hover svg{transform:translateX(3px)}
+.back-shelf:hover{color:var(--accent);transform:translateX(-3px)}
 
 /* ---------- 21. motion / keyframes ---------- */
 @keyframes dotPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}

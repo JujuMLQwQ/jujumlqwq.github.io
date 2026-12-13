@@ -101,8 +101,8 @@ code { font-family: var(--font-mono); font-size: .9em; padding: 2px 6px; border-
 }
 .login-card::before { content: "✿"; position: absolute; top: -18px; right: 26px; font-size: 28px; color: #ff9ec4; transform: rotate(14deg); text-shadow: 0 3px 0 #fff; }
 .login-card::after { content: "✦"; position: absolute; bottom: -16px; left: 30px; font-size: 24px; color: #ffd472; transform: rotate(-12deg); text-shadow: 0 3px 0 #fff; }
-.login-logo { width: 66px; height: 66px; margin: 0 auto 22px; border-radius: 22px; background: var(--grad); display: grid; place-items: center; box-shadow: 0 6px 0 rgba(160,110,150,.24), 0 16px 40px -14px var(--accent); transform: rotate(-8deg); }
-.login-logo span { font-size: 36px; font-weight: 800; color: #fff; font-family: Georgia, serif; transform: rotate(8deg); }
+.login-logo { width: 66px; height: 66px; margin: 0 auto 22px; display: grid; place-items: center; filter: drop-shadow(0 6px 0 rgba(160,110,150,.24)) drop-shadow(0 16px 20px -8px var(--accent)); transform: rotate(-8deg); }
+.login-logo img { width: 100%; height: 100%; }
 .login-card h1 { font-size: 30px; margin: 0 0 8px; font-weight: 800; font-family: var(--font-display); }
 .accent { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .login-card > .muted { margin-bottom: 30px; font-size: 13px; }
@@ -125,7 +125,8 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
   padding: 12px 20px; border-bottom: 2px solid var(--line); background: var(--panel); backdrop-filter: blur(16px);
 }
 .top-brand { display: flex; align-items: center; gap: 11px; }
-.mark { position: relative; width: 38px; height: 38px; border-radius: 13px; background: var(--grad); color: #fff; display: grid; place-items: center; font: 800 20px/1 Georgia, serif; transform: rotate(-6deg); box-shadow: 0 5px 0 rgba(160,110,150,.22); }
+.mark { position: relative; width: 38px; height: 38px; display: grid; place-items: center; transform: rotate(-6deg); filter: drop-shadow(0 4px 0 rgba(160,110,150,.22)); }
+.mark img { width: 100%; height: 100%; }
 .mark::after { content: "✦"; position: absolute; top: -9px; right: -9px; font-size: 15px; color: #ffd472; transform: rotate(14deg); text-shadow: 0 2px 0 #fff; }
 .tb-title { display: flex; flex-direction: column; line-height: 1.1; }
 .tb-title b { font-size: 15px; font-weight: 800; }

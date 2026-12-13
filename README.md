@@ -25,6 +25,7 @@
 | --- | --- |
 | 技术 | Node `.mjs` 构建期拼 HTML；零依赖、零运行时请求 |
 | 视觉 | CANDY PLANET 设计系统：樱花粉 / 薰衣草 / 薄荷，圆润字体、贴纸拼贴、弹性动效 |
+| 品牌 | 专属「软糖星球 J」SVG logo，统一用于顶栏、封面、favicon、OG 图与本地后台 |
 | 页面 | 封面 + 主页 + 软件 + 游戏 + 音乐 + 小说 + 笔记 + 画廊 + 关于 + 404 |
 | 内容 | 7 个软件、3 篇小说、5 篇笔记，均可后台可视化编辑 |
 | 语言 | zh / en / ja / ru / de 五语，`hreflang` 与语言路径自动生成 |
@@ -139,3 +140,4 @@ MIT License，详见 [LICENSE](LICENSE)。可以自由使用、修改、分发�
 [![Star History Chart](https://api.star-history.com/svg?repos=JujuMLQwQ/jujumlqwq.github.io&type=Date&theme=dark)](https://star-history.com/#JujuMLQwQ/jujumlqwq.github.io&Date)
 
 图由 [star-history.com](https://star-history.com) 按天绘制；图加载慢时，点图打开交互版。
+

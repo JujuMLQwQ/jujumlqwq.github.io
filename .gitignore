@@ -1,4 +1,5 @@
 # 本地浏览器配置、调试目录与 WorkBuddy 工作区数据
+site/.prof-logo/
 /.*
 !/.github/
 !/.gitignore

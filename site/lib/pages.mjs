@@ -45,7 +45,7 @@ export function pageGate(lang) {
       gateStickers() +
       '<div class="gate-aura" aria-hidden="true"><i class="ga-1"></i><i class="ga-2"></i><i class="ga-3"></i></div>' +
       '<div class="gate-orbit" aria-hidden="true"><span class="go-ring r1"></span><span class="go-ring r2"></span><span class="go-ring r3"></span><span class="go-core"></span><i class="go-sat s1"></i><i class="go-sat s2"></i><i class="go-sat s3"></i></div>' +
-      '<header class="gate-top"><a class="gate-mark" href="' + esc(U('gate', lang)) + '"><img src="' + BASE + '/assets/img/avatar.jpg" alt="" width="36" height="36"><b>' + esc(site.brand) + '</b><span>STUDIO</span></a>' +
+      '<header class="gate-top"><a class="gate-mark" href="' + esc(U('gate', lang)) + '"><img src="' + BASE + '/assets/img/logo.svg" alt="" width="36" height="36"><b>' + esc(site.brand) + '</b><span>STUDIO</span></a>' +
       '<div class="gate-langs">' + langs + '</div></header>' +
       '<div class="gate-core">' +
         '<p class="gate-kicker"><span></span>PORTFOLIO · EST. ' + String(site.startDate || '2024').slice(0, 4) + '</p>' +

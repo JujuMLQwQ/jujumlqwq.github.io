@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#0b0b14"/><rect x="1" y="1" width="62" height="62" rx="15.5" fill="none" stroke="url(#g)" stroke-width="2" opacity=".9"/><text x="32" y="42" font-family="Segoe UI,Helvetica,sans-serif" font-size="28" font-weight="800" text-anchor="middle" fill="url(#g)">Y</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Juju">
+  <defs>
+    <linearGradient id="jg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9ec4"/>
+      <stop offset=".52" stop-color="#b39ddb"/>
+      <stop offset="1" stop-color="#63cdae"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="10" width="50" height="50" rx="17" fill="#c9a6cf" opacity=".45"/>
+  <rect x="7" y="6" width="50" height="50" rx="17" fill="url(#jg)" stroke="#fff" stroke-width="2.4"/>
+  <path d="M17 15 Q24 10 34 11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <path d="M24 19 H38 V39 Q38 48 29 48 Q23 48 20 43" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="19" r="3.6" fill="#ffd472" stroke="#fff" stroke-width="1.6"/>
+  <path d="M49 12 l1.6 4.3 4.3 1.6 -4.3 1.6 -1.6 4.3 -1.6-4.3 -4.3-1.6 4.3-1.6z" fill="#ffd472" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

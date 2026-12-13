@@ -146,7 +146,7 @@ export function head(o) {
   const canonical = (site.site || '') + U(o.kind || 'home', lang, o.slug)
   const alts = altList(o.pathRest || '/').map((a) => '<link rel="alternate" hreflang="' + a.lang + '" href="' + esc((site.site || '') + a.href) + '">').join('') +
     '<link rel="alternate" hreflang="x-default" href="' + esc((site.site || '') + '/') + '">'
-  const og = o.cover ? esc(site.site + o.cover) : esc(site.site + '/assets/img/avatar.jpg')
+  const og = o.cover ? esc(site.site + o.cover) : esc(site.site + '/assets/img/og-logo.png')
   return '<!doctype html>\n<html lang="' + lang + '" data-theme="light">\n<head>\n' +
     '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
     '<title>' + esc(title) + '</title>\n' +
@@ -189,7 +189,7 @@ export function topbar(lang, active) {
   return '<a class="skip" href="#main">跳到正文</a>' +
     '<div class="scroll-progress" data-progress aria-hidden="true"><i></i></div>' +
     '<header class="topbar" data-topbar><div class="tb-inner">' +
-    '<a class="brand" href="' + esc(U('home', lang)) + '"><span class="brand-ava"><img src="' + BASE + '/assets/img/avatar.jpg" alt="" width="42" height="42"></span>' +
+    '<a class="brand" href="' + esc(U('home', lang)) + '"><span class="brand-logo"><img src="' + BASE + '/assets/img/logo.svg" alt="" width="42" height="42"></span>' +
     '<span class="brand-txt"><b>' + esc(site.brand) + '</b><i>' + esc(site.brandSub || '') + '</i></span></a>' +
     '<nav class="nav" aria-label="main">' + nav + '</nav>' + menu +
     '<div class="tb-right">' +
